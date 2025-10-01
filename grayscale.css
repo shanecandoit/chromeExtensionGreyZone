@@ -1,0 +1,13 @@
+html {
+  filter: grayscale(90%) !important;
+  background-color: black !important;
+}
+
+/* html * video{
+  filter: grayscale(100%) !important;
+} */
+
+.html5-video-player, .html5-video-container video { 
+  filter: grayscale(100%) !important; 
+}
+
